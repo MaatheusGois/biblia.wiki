@@ -1,0 +1,1 @@
+- [ ] Adicionar versões em inglês: https://github.com/thiagobodruk/bible
